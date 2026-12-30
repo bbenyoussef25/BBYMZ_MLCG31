@@ -1,0 +1,15 @@
+arm=leap k=0 n=4320000 tests=600 max|z|=3.208 (lag 0, streams 8,12) exceed|z|>3.935: 0
+arm=block k=0 n=4320000 tests=600 max|z|=3.075 (lag 0, streams 4,6) exceed|z|>3.935: 0
+arm=mrg k=0 n=4320000 tests=600 max|z|=3.370 (lag 2, streams 4,10) exceed|z|>3.935: 0
+arm=leap k=1 n=4320000 tests=600 max|z|=3.812 (lag 0, streams 8,12) exceed|z|>3.935: 0
+arm=block k=1 n=4320000 tests=600 max|z|=3.071 (lag 0, streams 0,7) exceed|z|>3.935: 0
+arm=mrg k=1 n=4320000 tests=600 max|z|=3.712 (lag 1, streams 2,15) exceed|z|>3.935: 0
+arm=leap k=2 n=4320000 tests=600 max|z|=3.397 (lag 1, streams 15,10) exceed|z|>3.935: 0
+arm=block k=2 n=4320000 tests=600 max|z|=3.743 (lag 1, streams 8,1) exceed|z|>3.935: 0
+arm=mrg k=2 n=4320000 tests=600 max|z|=3.550 (lag 1, streams 11,9) exceed|z|>3.935: 0
+arm=leap k=3 n=4320000 tests=600 max|z|=3.125 (lag 1, streams 14,13) exceed|z|>3.935: 0
+arm=block k=3 n=4320000 tests=600 max|z|=3.127 (lag 0, streams 2,9) exceed|z|>3.935: 0
+arm=mrg k=3 n=4320000 tests=600 max|z|=3.228 (lag 1, streams 9,13) exceed|z|>3.935: 0
+arm=leap k=4 n=4320000 tests=600 max|z|=3.724 (lag 2, streams 15,1) exceed|z|>3.935: 0
+arm=block k=4 n=4320000 tests=600 max|z|=3.357 (lag 0, streams 7,15) exceed|z|>3.935: 0
+arm=mrg k=4 n=4320000 tests=600 max|z|=3.465 (lag 2, streams 11,3) exceed|z|>3.935: 0

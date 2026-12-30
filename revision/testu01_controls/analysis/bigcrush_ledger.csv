@@ -1,0 +1,14 @@
+run,header_match,test_executions,summary_with_cpu,reported_statistics,pvals_reported,mnp2_t3_rows,mnp2_t3_detail_noncomputed,mnp2_t3_noncomputed,other_mnp2_rows,other_mnp2_printed_in_detail,clear_as_reported,reported_basis,clear_corrected,computed_basis,suspicious,cpu
+new a=62089911 seed=123 P=145 i=145,True,106,True,153,153,1,True,True,0,True,55,153,54,152,11,03:25:54.12
+new a=62089911 seed=123 P=16 i=1,True,106,True,155,155,1,True,True,2,True,59,155,58,154,20,03:24:49.62
+new a=62089911 seed=123 P=32 i=32,True,106,True,153,153,1,True,True,0,True,62,153,61,152,11,03:30:18.06
+new a=62089911 seed=123 P=79 i=79,True,106,True,153,153,1,True,True,0,True,60,153,59,152,5,03:29:47.51
+new a=62089911 seed=987654321 P=16 i=16,True,106,True,155,155,1,True,True,2,True,60,155,59,154,18,03:26:59.09
+new a=62089911 seed=987654321 P=1 i=1,True,106,True,153,153,1,True,True,0,True,55,153,54,152,10,03:28:25.27
+archived a=62089911 seed=123 P=16 i=16,True,106,True,155,155,1,True,True,2,True,57,155,56,154,18,03:40:09.57
+archived a=16807 seed=123 P=1 i=1,True,106,True,153,153,1,True,True,0,True,56,153,55,152,9,03:35:45.07
+archived a=48271 seed=123 P=1 i=1,True,106,True,153,153,1,True,True,0,True,60,153,59,152,6,03:35:54.10
+archived a=62089911 seed=123 P=1 i=1,True,106,True,153,153,1,True,True,0,True,55,153,54,152,9,03:36:38.26
+archived a=62089911 seed=123 P=256 i=256,True,106,True,153,153,1,True,True,0,True,60,153,59,152,8,03:38:40.73
+archived a=62089911 seed=123 P=4 i=4,True,106,True,153,153,1,True,True,0,True,60,153,59,152,7,03:31:27.96
+archived a=62089911 seed=123 P=64 i=64,True,106,True,153,153,1,True,True,0,True,61,153,60,152,12,03:37:43.51

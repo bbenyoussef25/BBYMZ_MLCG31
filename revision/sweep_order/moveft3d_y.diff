@@ -1,0 +1,17 @@
+--- moveft3d_orig.f	2026-12-27 18:00:51.383784117 +0300
++++ moveft3d_y.f	2026-12-27 18:00:48.829110173 +0300
+@@ -42,10 +42,10 @@
+          nxy=xymat(kk)
+ c        virtual processor (z-slab) that owns this plane:
+          iown=(nxy-1)*nvp/npz+1
+-         do 250 jj=1,npy
+-            nrow=rowmat(jj)
+-            do 220 ii=1,npx
+-               ncol=colmat(ii)
++         do 250 ii=1,npx
++            ncol=colmat(ii)
++            do 220 jj=1,npy
++               nrow=rowmat(jj)
+                if(y(ncol,nrow,nxy) .ne. 0 .and. y(ncol,nrow,nxy) 
+      1              .ne. 9999) then
+                   stat=y(ncol,nrow,nxy)

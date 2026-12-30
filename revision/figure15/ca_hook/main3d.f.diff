@@ -1,0 +1,34 @@
+--- ca/serial/main3d.f
++++ ca_hook/main3d.f
+@@ -49,6 +49,9 @@
+       real*4    prog_start, prog_finish, tarray(2), etime
+ c
+       real*8    incr(part+1),cover,wgro(part)
++      integer*4 isnap
++      real*8    thr(3)
++      data thr /0.30d0, 0.60d0, 0.90d0/
+       real*8    aw7,awg(6),awg7,pix,avgpix
+       logical   motion,mask,movie,full
+       character*1 onedim,TAB
+@@ -401,6 +404,8 @@
+       open(unit=22,file='growth.dat',status='unknown')
+       write(22,'(a)') '# iter days cells confluence'
+       write(22,'(i7,1x,f10.4,1x,i10,1x,f10.7)') 0, 0.0, ncells, cover
++      isnap=1
++      call snapocc(x,npx,npy,npz,0,0,0.0,cover)
+ c
+       do while (.not. full)
+ c      
+@@ -596,6 +601,12 @@
+          write(16,100) d_ay, cover
+          write(22,'(i7,1x,f10.4,1x,i10,1x,f10.7)') iter, d_ay, ncells, 
+      >        cover
++         if (isnap.le.3) then
++            if (cover.ge.thr(isnap)) then
++               call snapocc(x,npx,npy,npz,isnap,iter,d_ay,cover)
++               isnap=isnap+1
++            end if
++         end if
+  100     FORMAT(F10.6,4X,F9.6)
+ c
+          if (mostep .eq. 0) then

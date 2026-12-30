@@ -1,0 +1,24 @@
+--- moveft3d_orig.f	2026-12-27 18:00:51.383784117 +0300
++++ moveft3d_z.f	2026-12-27 18:00:48.829143653 +0300
+@@ -38,14 +38,14 @@
+ c     site and see whether it is ready for division or not. If not ready
+ c     to divide, the cell can move if possible.
+ c
+-      do 300 kk=1,npz
+-         nxy=xymat(kk)
++      do 300 jj=1,npy
++         nrow=rowmat(jj)
++         do 250 ii=1,npx
++            ncol=colmat(ii)
++            do 220 kk=1,npz
++               nxy=xymat(kk)
+ c        virtual processor (z-slab) that owns this plane:
+-         iown=(nxy-1)*nvp/npz+1
+-         do 250 jj=1,npy
+-            nrow=rowmat(jj)
+-            do 220 ii=1,npx
+-               ncol=colmat(ii)
++               iown=(nxy-1)*nvp/npz+1
+                if(y(ncol,nrow,nxy) .ne. 0 .and. y(ncol,nrow,nxy) 
+      1              .ne. 9999) then
+                   stat=y(ncol,nrow,nxy)

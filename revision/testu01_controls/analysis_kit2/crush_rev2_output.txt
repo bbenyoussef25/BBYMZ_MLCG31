@@ -1,0 +1,35 @@
+run,header_match,test_executions,summary_with_cpu,reported_statistics,pvals_reported,mnp2_t2_summary_rows,mnp2_t2_detail_noncomputed,mnp2_t2_excluded,computed_statistics,clear,suspicious,cpu
+new a=62089911 seed=123 P=256 i=1,True,96,True,140,140,1,True,True,139,38,7,00:27:12.93
+new a=62089911 seed=123 P=4 i=1,True,96,True,142,142,1,True,True,141,42,7,00:27:30.72
+new a=62089911 seed=123 P=64 i=1,True,96,True,140,140,1,True,True,139,43,3,00:27:18.28
+archived a=62089911 seed=123 P=16 i=16,True,96,True,140,140,1,True,True,139,40,5,00:27:30.65
+archived a=16807 seed=123 P=1 i=1,True,96,True,140,140,1,True,True,139,40,11,00:27:45.77
+archived a=48271 seed=123 P=1 i=1,True,96,True,140,140,1,True,True,139,35,4,00:27:51.82
+archived a=62089911 seed=123 P=1 i=1,True,96,True,140,140,1,True,True,139,36,5,00:27:39.21
+archived a=62089911 seed=123 P=256 i=256,True,96,True,140,140,1,True,True,139,37,7,00:27:05.82
+archived a=62089911 seed=123 P=4 i=4,True,96,True,142,142,1,True,True,141,43,6,00:28:14.14
+archived a=62089911 seed=123 P=64 i=64,True,96,True,140,140,1,True,True,139,42,5,00:27:56.94
+
+Selected families, every summary statistic (test index: raw p, class):
+  new a=62089911 seed=123 P=256 i=1: #33 Gap, r = 0: eps [clear]; #34 Gap, r = 22: eps [clear]; #37 Permutation, r = 0: 1 -  6.8e-6 [suspicious]; #38 Permutation, r = 15: 1 - 3.6e-11 [clear]; #40 CollisionPermut, r = 15: 0.9994 [suspicious]
+  new a=62089911 seed=123 P=4 i=1: #9 CollisionOver, t = 20: eps [clear]; #10 CollisionOver, t = 20: eps [clear]; #33 Gap, r = 0: eps [clear]; #34 Gap, r = 22: eps [clear]; #37 Permutation, r = 0: 1 - 4.7e-14 [clear]; #38 Permutation, r = 15: 1 - eps1 [clear]; #39 CollisionPermut, r = 0: 1 -  1.0e-5 [suspicious]; #40 CollisionPermut, r = 15: 1 - 5.9e-10 [suspicious]
+  new a=62089911 seed=123 P=64 i=1: #9 CollisionOver, t = 20: 1 - eps1 [clear]; #10 CollisionOver, t = 20: 1 - eps1 [clear]; #33 Gap, r = 0: eps [clear]; #34 Gap, r = 22: eps [clear]; #37 Permutation, r = 0: 1 - eps1 [clear]; #38 Permutation, r = 15: 1 - eps1 [clear]; #39 CollisionPermut, r = 0: 4.8e-11 [clear]; #40 CollisionPermut, r = 15: 5.1e-6 [suspicious]
+  archived a=62089911 seed=123 P=16 i=16: #9 CollisionOver, t = 20: 1 - eps1 [clear]; #10 CollisionOver, t = 20: 1 - 1.8e-15 [clear]; #33 Gap, r = 0: eps [clear]; #34 Gap, r = 22: eps [clear]; #37 Permutation, r = 0: eps [clear]; #38 Permutation, r = 15: eps [clear]; #39 CollisionPermut, r = 0: 1 -  5.1e-5 [suspicious]
+  archived a=16807 seed=123 P=1 i=1: #9 CollisionOver, t = 20: 1 -  7.9e-9 [suspicious]; #10 CollisionOver, t = 20: 1 -  7.6e-6 [suspicious]; #37 Permutation, r = 0: 1 - eps1 [clear]; #38 Permutation, r = 15: 1 - eps1 [clear]; #39 CollisionPermut, r = 0: 4.5e-15 [clear]; #40 CollisionPermut, r = 15: 1.1e-9 [suspicious]
+  archived a=48271 seed=123 P=1 i=1: #37 Permutation, r = 0: 1 -  6.7e-6 [suspicious]; #38 Permutation, r = 15: 1 -  8.2e-6 [suspicious]; #40 CollisionPermut, r = 15: 0.9995 [suspicious]
+  archived a=62089911 seed=123 P=1 i=1: #38 Permutation, r = 15: 1 -  2.9e-6 [suspicious]; #39 CollisionPermut, r = 0: 1 - 1.4e-12 [clear]; #40 CollisionPermut, r = 15: 1 - 5.5e-10 [suspicious]
+  archived a=62089911 seed=123 P=256 i=256: #33 Gap, r = 0: eps [clear]; #34 Gap, r = 22: eps [clear]; #37 Permutation, r = 0: 1 -  1.2e-7 [suspicious]; #38 Permutation, r = 15: 1 -  4.7e-7 [suspicious]
+  archived a=62089911 seed=123 P=4 i=4: #9 CollisionOver, t = 20: eps [clear]; #10 CollisionOver, t = 20: eps [clear]; #33 Gap, r = 0: eps [clear]; #34 Gap, r = 22: eps [clear]; #37 Permutation, r = 0: 1 - 2.3e-15 [clear]; #38 Permutation, r = 15: 1 - eps1 [clear]; #39 CollisionPermut, r = 0: 1 - 9.1e-12 [clear]; #40 CollisionPermut, r = 15: 1 -  1.1e-9 [suspicious]
+  archived a=62089911 seed=123 P=64 i=64: #9 CollisionOver, t = 20: 1 - eps1 [clear]; #10 CollisionOver, t = 20: 1 - eps1 [clear]; #33 Gap, r = 0: eps [clear]; #34 Gap, r = 22: eps [clear]; #37 Permutation, r = 0: 1 - 4.4e-12 [clear]; #38 Permutation, r = 15: 1 - eps1 [clear]; #39 CollisionPermut, r = 0: 1.5e-6 [suspicious]; #40 CollisionPermut, r = 15: 1.9e-7 [suspicious]
+
+Clear failures by family:
+  new a=62089911 seed=123 P=256 i=1: BirthdaySpacings 7, ClosePairs 12, ClosePairsBitMatch 2, CollisionOver 6, Fourier3 1, Gap 2, HammingIndep 1, MaxOft 4, Permutation 1, SerialOver 2
+  new a=62089911 seed=123 P=4 i=1: BirthdaySpacings 7, ClosePairs 14, ClosePairsBitMatch 1, CollisionOver 8, Fourier3 1, Gap 2, HammingIndep 1, MaxOft 4, Permutation 2, SerialOver 2
+  new a=62089911 seed=123 P=64 i=1: BirthdaySpacings 7, ClosePairs 12, ClosePairsBitMatch 2, CollisionOver 8, CollisionPermut 1, Fourier3 2, Gap 2, HammingIndep 1, MaxOft 4, Permutation 2, SerialOver 2
+  archived a=62089911 seed=123 P=16 i=16: BirthdaySpacings 7, ClosePairs 12, ClosePairsBitMatch 1, CollisionOver 8, Fourier3 2, Gap 2, HammingIndep 1, MaxOft 3, Permutation 2, SerialOver 2
+  archived a=16807 seed=123 P=1 i=1: BirthdaySpacings 7, ClosePairs 12, ClosePairsBitMatch 2, CollisionOver 6, CollisionPermut 1, Fourier3 2, HammingIndep 1, MaxOft 4, Permutation 2, Run of bits 1, SerialOver 2
+  archived a=48271 seed=123 P=1 i=1: BirthdaySpacings 7, ClosePairs 12, ClosePairsBitMatch 2, CollisionOver 6, Fourier3 1, HammingIndep 1, MaxOft 4, SerialOver 2
+  archived a=62089911 seed=123 P=1 i=1: BirthdaySpacings 7, ClosePairs 12, ClosePairsBitMatch 2, CollisionOver 6, CollisionPermut 1, Fourier3 1, HammingIndep 1, MaxOft 4, SerialOver 2
+  archived a=62089911 seed=123 P=256 i=256: BirthdaySpacings 7, ClosePairs 12, ClosePairsBitMatch 2, CollisionOver 6, Fourier3 1, Gap 2, HammingIndep 1, MaxOft 4, SerialOver 2
+  archived a=62089911 seed=123 P=4 i=4: BirthdaySpacings 7, ClosePairs 14, ClosePairsBitMatch 1, CollisionOver 8, CollisionPermut 1, Fourier3 1, Gap 2, HammingIndep 1, MaxOft 4, Permutation 2, SerialOver 2
+  archived a=62089911 seed=123 P=64 i=64: BirthdaySpacings 7, ClosePairs 12, ClosePairsBitMatch 2, CollisionOver 8, Fourier3 2, Gap 2, HammingIndep 1, MaxOft 4, Permutation 2, SerialOver 2

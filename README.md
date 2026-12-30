@@ -1,6 +1,6 @@
 ### mlcg31: parallel random number streams for 3D tissue growth
 
-Companion repository for "Assessing Random Number Streams for Parallel 3D Tissue-Growth Simulation: Statistical Testing, Lattice Quality and Period Sufficiency" by Belgacem Ben Youssef and Mansour Zuair. Release candidate of 15 December 2026; not yet a published release.
+Companion repository for "Assessing Random Number Streams for Parallel 3D Tissue-Growth Simulation: Statistical Testing, Lattice Quality and Period Sufficiency" by Belgacem Ben Youssef and Mansour Zuair. Updated for the first revision of the article (December 2026); not yet a published release. The analyses added in the revision are in `revision/` (see `revision/README.md`).
 
 Generator: prime-modulus multiplicative linear congruential generator (MLCG), m = 2^31 - 1 = 2147483647,
 a = 62089911, base seed 123, with parallel streams by leaping and by block splitting; MRG32k3a for comparison.
@@ -13,11 +13,12 @@ a = 62089911, base seed 123, with parallel streams by leaping and by block split
 |`ca/mpi/`|MPI slab CA with the stream configurations (`rng\\\_arms.f90`, `power\\\_mod.f`, `xchg.f`); `rngcheck/` checks the seed initialization and leaped generation without MPI|Sections 3.8, 4.5–4.6, Appendix|
 |`spectral/`|exact spectral test (`spec.py`), scan of all leap multipliers P = 1–256 (`scan.py`), results `spec.json`, `scan.json`|Tables 3, 5; Figure 12|
 |`testu01/`|SmallCrush, Crush and BigCrush drivers with their complete reports; Crush on MRG32k3a (`mrgcrush/`)|Tables 4, 6, 7; Sections 3.6, 4.2–4.3|
-|`period/`|random draws per site R for lattices 100^3–415^3 at four seeding densities (32 runs): scripts, `rscan.json`, `rscan\\\_table.txt`, Figure 13 script, two exploratory runs|Section 4.4; Tables 8–9; Figure 13|
-|`stats/`|analysis scripts (Welch, Kolmogorov–Smirnov, TOST, chi-square isotropy, Kruskal–Wallis, Mann–Whitney) and their outputs for the four studies (`results/emul210`, `emul2097`, `mpi210`, `mpival64`), including the per-run tables|Sections 4.5–4.6; Tables 10–11; Figures 14, A3|
+|`period/`|random draws per site R for lattices 100^3–415^3 at four seeding densities (32 runs): scripts, `rscan.json`, `rscan\\\_table.txt`, Figure 13 script, two exploratory runs|Section 4.4; Tables 10–11; Figure 13|
+|`stats/`|analysis scripts (Welch, Kolmogorov–Smirnov, TOST, chi-square isotropy, Kruskal–Wallis, Mann–Whitney) and their outputs for the four studies (`results/emul210`, `emul2097`, `mpi210`, `mpival64`), including the per-run tables|Sections 4.5–4.6; Tables 12, 16; Figures 14, A3|
 |`data/`|run records of the replicate studies: for the 180 runs of the 210-cell studies the growth curve (`growth.dat`), `run\\\_summary.dat` and `rng.data` (`data/emul210/runs/`, `data/mpi210/runs/`); per-run tables of the random numbers drawn per processor for all 280 runs, and a summary|Sections 4.4–4.6|
 |`figures/`|scripts for Figures 1–12, A1 and A2 (`make\\\_all.sh`), replacement captions for Figures 6–7, and all outputs in `out/`|all figures|
 |`verify/`|`verify.py`: independent checks of the reference states, the draw records and the equivalence results; `tost.csv`: Welch and paired TOST results|—|
+|`revision/`|records, code and outputs of the analyses added in the first revision: direction-change evidence, TestU01 control runs, cross-stream diagnostics, the sweep-order and P = 54 studies, Supplementary Tables S1 and S2, the revised Figure 4, 600-dpi Figures 4 and 12, and Figure 15 with its sources and a 600-dpi version; own README and `SHA256SUMS`|Sections 3.2.2–3.2.3, 3.4.1, 3.6, 3.9, 4.3, 4.5; Tables 8, 9, 13–15; Figures 4, 12, 15; Tables S1, S2|
 
 Each folder has its own README with build and run instructions.
 

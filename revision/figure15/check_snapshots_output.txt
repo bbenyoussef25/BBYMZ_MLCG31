@@ -1,0 +1,4 @@
+snapshot 0: iteration 0, t = 0.000 days, 2,097 cells = 0.10% of sites (snaps.txt 0.10%), boundary 0%, interior 0%
+snapshot 1: iteration 748, t = 6.233 days, 633,758 cells = 30.22% of sites (snaps.txt 30.22%), boundary 54%, interior 29%
+snapshot 2: iteration 836, t = 6.967 days, 1,265,879 cells = 60.36% of sites (snaps.txt 60.36%), boundary 75%, interior 60%
+snapshot 3: iteration 901, t = 7.508 days, 1,893,812 cells = 90.30% of sites (snaps.txt 90.30%), boundary 92%, interior 90%

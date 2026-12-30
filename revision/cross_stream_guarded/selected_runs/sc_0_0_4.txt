@@ -1,0 +1,44 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = 20d3304f5640, Linux
+
+P=16 round-robin scheme=0 replicate=0
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 400000,  r = 24,   d =   64,   k =   64
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   19
+Chi-square statistic                  :    8.30
+p-value of test                       :    0.98
+
+-----------------------------------------------
+CPU time used                    :  00:00:04.28
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        P=16 round-robin scheme=0 replicate=0
+ Number of statistics:  1
+ Total CPU time:   00:00:04.28
+
+ All tests were passed
+
+
+
+RESULTS	SimpPoker=0.98336137333357265
+COUNTS 1600000 1600000 1600000 1600000 1600000 1600000 1600000 1600000 1600000 1600000 1600000 1600000 1600000 1600000 1600000 1600000

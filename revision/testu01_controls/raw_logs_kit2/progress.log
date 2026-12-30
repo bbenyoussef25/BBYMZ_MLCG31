@@ -1,0 +1,14 @@
+start Mon Dec 28 01:49:43 +03 2026  jobs=10  host=Benyoussef  gcc=15.2.0
+started  bigcrush 123 4 1 62089911  Mon Dec 28 01:49:43 +03 2026
+started  bigcrush 123 256 1 62089911  Mon Dec 28 01:49:43 +03 2026
+started  bigcrush 123 64 1 62089911  Mon Dec 28 01:49:43 +03 2026
+started  crush 123 4 1 62089911  Mon Dec 28 01:49:43 +03 2026
+started  crush 123 64 1 62089911  Mon Dec 28 01:49:43 +03 2026
+started  crush 123 256 1 62089911  Mon Dec 28 01:49:43 +03 2026
+finished crush 123 256 1 62089911  Mon Dec 28 02:16:56 +03 2026
+finished crush 123 64 1 62089911  Mon Dec 28 02:17:01 +03 2026
+finished crush 123 4 1 62089911  Mon Dec 28 02:17:14 +03 2026
+finished bigcrush 123 4 1 62089911  Mon Dec 28 04:19:26 +03 2026
+finished bigcrush 123 64 1 62089911  Mon Dec 28 04:20:17 +03 2026
+finished bigcrush 123 256 1 62089911  Mon Dec 28 04:22:03 +03 2026
+All done Mon Dec 28 04:22:03 +03 2026

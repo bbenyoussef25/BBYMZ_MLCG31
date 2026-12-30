@@ -1,0 +1,26 @@
+start Sun Dec 27 19:58:32 +03 2026  jobs=10  host=Benyoussef  gcc=15.2.0
+started  bigcrush 123 79 79 62089911  Sun Dec 27 19:58:32 +03 2026
+started  bigcrush 987654321 1 1 62089911  Sun Dec 27 19:58:32 +03 2026
+started  bigcrush 123 32 32 62089911  Sun Dec 27 19:58:32 +03 2026
+started  bigcrush 987654321 16 16 62089911  Sun Dec 27 19:58:32 +03 2026
+started  bigcrush 123 16 1 62089911  Sun Dec 27 19:58:32 +03 2026
+started  bigcrush 123 145 145 62089911  Sun Dec 27 19:58:32 +03 2026
+started  crush 123 32 32 62089911  Sun Dec 27 19:58:32 +03 2026
+started  crush 123 79 79 62089911  Sun Dec 27 19:58:32 +03 2026
+started  crush 987654321 1 1 62089911  Sun Dec 27 19:58:32 +03 2026
+started  crush 123 16 1 62089911  Sun Dec 27 19:58:32 +03 2026
+finished crush 987654321 1 1 62089911  Sun Dec 27 20:34:24 +03 2026
+started  crush 987654321 16 16 62089911  Sun Dec 27 20:34:24 +03 2026
+finished crush 123 32 32 62089911  Sun Dec 27 20:34:33 +03 2026
+started  crush 123 145 145 62089911  Sun Dec 27 20:34:33 +03 2026
+finished crush 123 16 1 62089911  Sun Dec 27 20:34:35 +03 2026
+finished crush 123 79 79 62089911  Sun Dec 27 20:34:47 +03 2026
+finished crush 987654321 16 16 62089911  Sun Dec 27 21:07:36 +03 2026
+finished crush 123 145 145 62089911  Sun Dec 27 21:08:16 +03 2026
+finished bigcrush 123 16 1 62089911  Sun Dec 27 23:23:22 +03 2026
+finished bigcrush 123 145 145 62089911  Sun Dec 27 23:24:27 +03 2026
+finished bigcrush 987654321 16 16 62089911  Sun Dec 27 23:25:32 +03 2026
+finished bigcrush 987654321 1 1 62089911  Sun Dec 27 23:26:58 +03 2026
+finished bigcrush 123 79 79 62089911  Sun Dec 27 23:28:20 +03 2026
+finished bigcrush 123 32 32 62089911  Sun Dec 27 23:28:51 +03 2026
+All done Sun Dec 27 23:28:51 +03 2026

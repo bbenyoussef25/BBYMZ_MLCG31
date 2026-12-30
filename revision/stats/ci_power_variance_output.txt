@@ -1,0 +1,16 @@
+== Emulation 210
+  T_conf_days: pooled SD 0.0383 d, MDD(80%, two-sided 5%) = 0.313% ; TOST power at true 0: 1.000, at 0.5%: 0.998
+  t50_days: pooled SD 0.0145 d, MDD(80%, two-sided 5%) = 0.145% ; TOST power at true 0: 1.000, at 0.5%: 1.000
+  t90_days: pooled SD 0.0158 d, MDD(80%, two-sided 5%) = 0.145% ; TOST power at true 0: 1.000, at 0.5%: 1.000
+  Brown-Forsythe T_conf across ['block', 'leap', 'mrg', 'serial', 'serialb'] p = 0.830
+== Emulation 2097
+  T_conf_days: pooled SD 0.0268 d, MDD(80%, two-sided 5%) = 0.279% ; TOST power at true 0: 1.000, at 0.5%: 1.000
+  t50_days: pooled SD 0.0050 d, MDD(80%, two-sided 5%) = 0.067% ; TOST power at true 0: 1.000, at 0.5%: 1.000
+  t90_days: pooled SD 0.0052 d, MDD(80%, two-sided 5%) = 0.064% ; TOST power at true 0: 1.000, at 0.5%: 1.000
+  Brown-Forsythe T_conf across ['block', 'leap', 'mrg', 'serial', 'serialb'] p = 0.468
+== MPI 210
+  T_conf_days: pooled SD 0.0310 d, MDD(80%, two-sided 5%) = 0.253% ; TOST power at true 0: 1.000, at 0.5%: 1.000
+  t50_days: pooled SD 0.0161 d, MDD(80%, two-sided 5%) = 0.160% ; TOST power at true 0: 1.000, at 0.5%: 1.000
+  t90_days: pooled SD 0.0168 d, MDD(80%, two-sided 5%) = 0.154% ; TOST power at true 0: 1.000, at 0.5%: 1.000
+  Brown-Forsythe T_conf across ['block', 'leap', 'mrg', 'serial'] p = 0.351
+wrote ci_table.csv

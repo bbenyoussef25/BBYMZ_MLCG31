@@ -1,0 +1,80 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = 20d3304f5640, Linux
+
+P=16 round-robin scheme=1 replicate=19
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1000000,  r =  0,   s = 30,   L0 =  150,   L1 =  150
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   52.51
+p-value of test                       :    0.45
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   47.68
+p-value of test                       :    0.64
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   75
+ChiSquare statistic                   :   77.26
+p-value of test                       :    0.41
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   44
+ChiSquare statistic                   :   48.06
+p-value of test                       :    0.31
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   26
+ChiSquare statistic                   :   33.29
+p-value of test                       :    0.15
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:06.29
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        P=16 round-robin scheme=1 replicate=19
+ Number of statistics:  5
+ Total CPU time:   00:00:06.29
+
+ All tests were passed
+
+
+
+RESULTS	RandomWalk1 H=0.45410270561271981	RandomWalk1 M=0.64425758458000815	RandomWalk1 J=0.40636035883631338	RandomWalk1 R=0.31196261800473379	RandomWalk1 C=0.15391192224350692
+COUNTS 312500 312500 312500 312500 312500 312500 312500 312500 312500 312500 312500 312500 312500 312500 312500 312500

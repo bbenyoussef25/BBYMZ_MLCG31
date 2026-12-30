@@ -1,0 +1,11 @@
+--- src/cell3d.data	2026-12-27 17:56:17.635576354 +0300
++++ src54/cell3d.data	2026-12-27 18:05:17.090905741 +0300
+@@ -5,7 +5,7 @@
+ 32		! cir: radius of cylinder
+ 1		! st_height: length of cylinder = end_height - st_height.
+ 129		! end_height: length of cylinder = end_height - st_height. 
+-210		! ncells: number of cells in initial seeding density (sparse); 210 = 0.01% of 128^3.
++177		! ncells: 0.01% of 128x128x108 (P = 54 study).
+ 10		! nwait: number of time steps defore cell changes direction.
+ 5		! nwait0: # of time steps in stationary state before cell ,, .
+ 1 		! fac: speed factor.

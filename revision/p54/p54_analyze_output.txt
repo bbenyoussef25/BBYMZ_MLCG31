@@ -1,0 +1,38 @@
+arm   Tc mean sd | t50 | t90 | R | max draws/proc (frac L) | max total
+leap 11.1558±0.0351 9.1453±0.0152 9.8973±0.0168 29.3626±0.0419 1771023 0.9082 52164562 0.4954 {np.str_('F')}
+block 11.1500±0.0617 9.1417±0.0219 9.8968±0.0224 29.3558±0.0725 1778129 0.9119 52291060 0.4966 {np.str_('F')}
+mrg 11.1442±0.0383 9.1467±0.0157 9.8955±0.0167 29.3459±0.0483 1773182 0.9093 52071124 0.4945 {np.str_('F')}
+serialb 11.1396±0.0285 9.1437±0.0149 9.8964±0.0163 29.3445±0.0308 52050198 26.6924 52050198 0.4943 {np.str_('F')}
+
+vs serialb: diff% [90% CI] Welch p, TOST p (±1% ref mean), paired TOST p (MLCG)
+leap  -serialb Tc   +0.146% [-0.007, +0.299] p=0.116 TOST=1.3e-11 paired=6.51e-09
+leap  -serialb t50  +0.018% [-0.070, +0.105] p=0.733 TOST=3.1e-21 paired=2.25e-14
+leap  -serialb t90  +0.009% [-0.080, +0.098] p=0.862 TOST=4.4e-21 paired=1.60e-14
+block -serialb Tc   +0.093% [-0.139, +0.326] p=0.499 TOST=2.0e-07 paired=5.96e-06
+block -serialb t50  -0.021% [-0.131, +0.088] p=0.744 TOST=1.1e-16 paired=6.94e-13
+block -serialb t90  +0.004% [-0.102, +0.110] p=0.947 TOST=8.0e-18 paired=1.00e-12
+mrg   -serialb Tc   +0.041% [-0.121, +0.203] p=0.671 TOST=4.1e-12 paired=
+mrg   -serialb t50  +0.033% [-0.056, +0.122] p=0.540 TOST=9.8e-21 paired=
+mrg   -serialb t90  -0.009% [-0.098, +0.080] p=0.863 TOST=2.1e-21 paired=
+leap  -block   Tc   +0.052% [-0.189, +0.294] p=0.716 TOST=1.1e-07 paired=7.12e-06
+leap  -block   t50  +0.039% [-0.071, +0.149] p=0.552 TOST=1.4e-16 paired=3.24e-12
+leap  -block   t90  +0.005% [-0.102, +0.112] p=0.937 TOST=8.2e-18 paired=2.79e-12
+leap  -mrg     Tc   +0.105% [-0.071, +0.281] p=0.322 TOST=1.1e-10 paired=
+leap  -mrg     t50  -0.015% [-0.105, +0.075] p=0.782 TOST=2.5e-21 paired=
+leap  -mrg     t90  +0.018% [-0.072, +0.109] p=0.733 TOST=8.8e-21 paired=
+block -mrg     Tc   +0.052% [-0.195, +0.299] p=0.721 TOST=1.3e-07 paired=
+block -mrg     t50  -0.054% [-0.165, +0.057] p=0.418 TOST=2.2e-16 paired=
+block -mrg     t90  +0.013% [-0.093, +0.120] p=0.833 TOST=1.1e-17 paired=
+
+Directions (per-run fractions, % excess over 1/6; pooled):
+leap div dev max 0.435% motion axis shares x,y,z excess %%: +0.727 -0.114 -0.612 EWvsNS 0.842 HvsV 0.924
+block div dev max 0.382% motion axis shares x,y,z excess %%: +0.726 -0.115 -0.612 EWvsNS 0.842 HvsV 0.923
+mrg div dev max 0.405% motion axis shares x,y,z excess %%: +0.740 -0.130 -0.610 EWvsNS 0.871 HvsV 0.920
+serialb div dev max 0.402% motion axis shares x,y,z excess %%: +0.739 -0.124 -0.615 EWvsNS 0.864 HvsV 0.928
+div E KW p=0.521 adj=1.000; div N KW p=0.206 adj=1.000; div W KW p=0.291 adj=1.000; div S KW p=0.500 adj=1.000; div U KW p=0.783 adj=1.000; div D KW p=0.434 adj=1.000; 
+mig E KW p=0.098 adj=0.585; mig N KW p=0.728 adj=1.000; mig W KW p=0.120 adj=0.722; mig S KW p=0.695 adj=1.000; mig U KW p=0.233 adj=1.000; mig D KW p=0.170 adj=1.000; 
+leap Tc sd 0.0351
+block Tc sd 0.0617
+mrg Tc sd 0.0383
+serialb Tc sd 0.0285
+Brown-Forsythe Tc LeveneResult(statistic=np.float64(3.4465247196275945), pvalue=np.float64(0.020749625930297392))

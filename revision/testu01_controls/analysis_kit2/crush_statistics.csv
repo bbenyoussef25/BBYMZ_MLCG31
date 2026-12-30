@@ -1,0 +1,467 @@
+run,test,statistic,p_raw,p,cls,direction
+new a=62089911 seed=123 P=256 i=1,1,"SerialOver, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,2,"SerialOver, t = 4",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,3,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,4,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,5,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,6,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,7,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,8,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,11,"BirthdaySpacings, t = 2",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=256 i=1,12,"BirthdaySpacings, t = 3",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=256 i=1,13,"BirthdaySpacings, t = 4",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=256 i=1,14,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=256 i=1,15,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=256 i=1,16,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=256 i=1,17,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=256 i=1,18,"ClosePairs NP, t = 2",3.2e-157,3.2e-157,clear,p→0
+new a=62089911 seed=123 P=256 i=1,18,"ClosePairs mNP, t = 2",3.2e-157,3.2e-157,clear,p→0
+new a=62089911 seed=123 P=256 i=1,18,"ClosePairs mNP1, t = 2",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=256 i=1,18,"ClosePairs mNP2, t = 2",eps,0.0,excluded (noncomputed),p→0
+new a=62089911 seed=123 P=256 i=1,18,"ClosePairs NJumps, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,19,"ClosePairs NP, t = 3",3.2e-157,3.2e-157,clear,p→0
+new a=62089911 seed=123 P=256 i=1,19,"ClosePairs mNP, t = 3",3.2e-157,3.2e-157,clear,p→0
+new a=62089911 seed=123 P=256 i=1,19,"ClosePairs mNP1, t = 3",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=256 i=1,19,"ClosePairs NJumps, t = 3",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,20,"ClosePairs NP, t = 7",1.8e-79,1.8e-79,clear,p→0
+new a=62089911 seed=123 P=256 i=1,20,"ClosePairs mNP, t = 7",1.8e-79,1.8e-79,clear,p→0
+new a=62089911 seed=123 P=256 i=1,20,"ClosePairs mNP1, t = 7",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=256 i=1,20,"ClosePairs NJumps, t = 7",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,21,"ClosePairsBitMatch, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,22,"ClosePairsBitMatch, t = 4",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,33,"Gap, r = 0",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=256 i=1,34,"Gap, r = 22",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=256 i=1,37,"Permutation, r = 0",1 -  6.8e-6,0.9999932,suspicious,p→1
+new a=62089911 seed=123 P=256 i=1,38,"Permutation, r = 15",1 - 3.6e-11,0.999999999964,clear,p→1
+new a=62089911 seed=123 P=256 i=1,40,"CollisionPermut, r = 15",0.9994,0.9994,suspicious,p→1
+new a=62089911 seed=123 P=256 i=1,41,"MaxOft, t = 5",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,42,"MaxOft, t = 10",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,43,"MaxOft, t = 20",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,44,"MaxOft, t = 30",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=256 i=1,74,"Fourier3, r = 0",2.0e-8,2e-08,suspicious,p→0
+new a=62089911 seed=123 P=256 i=1,75,"Fourier3, r = 20",8.0e-50,8e-50,clear,p→0
+new a=62089911 seed=123 P=256 i=1,78,"PeriodsInStrings, r = 0",1.9e-4,0.00019,suspicious,p→0
+new a=62089911 seed=123 P=256 i=1,79,"PeriodsInStrings, r = 15",4.8e-9,4.8e-09,suspicious,p→0
+new a=62089911 seed=123 P=256 i=1,85,"HammingIndep, L = 30",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=256 i=1,91,"Run of bits, r = 0",5.1e-6,5.1e-06,suspicious,p→0
+new a=62089911 seed=123 P=256 i=1,92,"Run of bits, r = 20",8.5e-4,0.00085,suspicious,p→0
+new a=62089911 seed=123 P=4 i=1,1,"SerialOver, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=4 i=1,2,"SerialOver, t = 4",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,3,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=4 i=1,4,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=4 i=1,5,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=4 i=1,6,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=4 i=1,7,"CollisionOver, t = 8",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,8,"CollisionOver, t = 8",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,9,"CollisionOver, t = 20",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,10,"CollisionOver, t = 20",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,11,"BirthdaySpacings, t = 2",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,12,"BirthdaySpacings, t = 3",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,13,"BirthdaySpacings, t = 4",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,14,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,15,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,16,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,17,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,18,"ClosePairs NP, t = 2",3.2e-157,3.2e-157,clear,p→0
+new a=62089911 seed=123 P=4 i=1,18,"ClosePairs mNP, t = 2",3.2e-157,3.2e-157,clear,p→0
+new a=62089911 seed=123 P=4 i=1,18,"ClosePairs mNP1, t = 2",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,18,"ClosePairs mNP2, t = 2",eps,0.0,excluded (noncomputed),p→0
+new a=62089911 seed=123 P=4 i=1,18,"ClosePairs NJumps, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=4 i=1,19,"ClosePairs NP, t = 3",1.8e-103,1.8e-103,clear,p→0
+new a=62089911 seed=123 P=4 i=1,19,"ClosePairs mNP, t = 3",3.2e-157,3.2e-157,clear,p→0
+new a=62089911 seed=123 P=4 i=1,19,"ClosePairs mNP1, t = 3",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,19,"ClosePairs mNP2, t = 3",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,19,"ClosePairs NJumps, t = 3",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,19,"ClosePairs mNP2S, t = 3",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,20,"ClosePairs NP, t = 7",1.8e-79,1.8e-79,clear,p→0
+new a=62089911 seed=123 P=4 i=1,20,"ClosePairs mNP, t = 7",1.8e-79,1.8e-79,clear,p→0
+new a=62089911 seed=123 P=4 i=1,20,"ClosePairs mNP1, t = 7",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,20,"ClosePairs NJumps, t = 7",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=4 i=1,21,"ClosePairsBitMatch, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=4 i=1,22,"ClosePairsBitMatch, t = 4",1 -  4.8e-7,0.99999952,suspicious,p→1
+new a=62089911 seed=123 P=4 i=1,33,"Gap, r = 0",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,34,"Gap, r = 22",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,37,"Permutation, r = 0",1 - 4.7e-14,0.999999999999953,clear,p→1
+new a=62089911 seed=123 P=4 i=1,38,"Permutation, r = 15",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=4 i=1,39,"CollisionPermut, r = 0",1 -  1.0e-5,0.99999,suspicious,p→1
+new a=62089911 seed=123 P=4 i=1,40,"CollisionPermut, r = 15",1 - 5.9e-10,0.99999999941,suspicious,p→1
+new a=62089911 seed=123 P=4 i=1,41,"MaxOft, t = 5",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=4 i=1,42,"MaxOft, t = 10",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=4 i=1,43,"MaxOft, t = 20",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=4 i=1,44,"MaxOft, t = 30",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=4 i=1,65,RandomWalk1 H (L = 90),5.5e-5,5.5e-05,suspicious,p→0
+new a=62089911 seed=123 P=4 i=1,74,"Fourier3, r = 0",1.5e-14,1.5e-14,clear,p→0
+new a=62089911 seed=123 P=4 i=1,75,"Fourier3, r = 20",3.1e-4,0.00031,suspicious,p→0
+new a=62089911 seed=123 P=4 i=1,78,"PeriodsInStrings, r = 0",0.9997,0.9997,suspicious,p→1
+new a=62089911 seed=123 P=4 i=1,85,"HammingIndep, L = 30",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=4 i=1,86,"HammingIndep, L = 30",5.1e-4,0.00051,suspicious,p→0
+new a=62089911 seed=123 P=64 i=1,1,"SerialOver, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,2,"SerialOver, t = 4",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,3,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,4,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,5,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,6,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,7,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,8,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,9,"CollisionOver, t = 20",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,10,"CollisionOver, t = 20",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,11,"BirthdaySpacings, t = 2",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=64 i=1,12,"BirthdaySpacings, t = 3",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=64 i=1,13,"BirthdaySpacings, t = 4",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=64 i=1,14,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=64 i=1,15,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=64 i=1,16,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=64 i=1,17,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=64 i=1,18,"ClosePairs NP, t = 2",3.2e-157,3.2e-157,clear,p→0
+new a=62089911 seed=123 P=64 i=1,18,"ClosePairs mNP, t = 2",3.2e-157,3.2e-157,clear,p→0
+new a=62089911 seed=123 P=64 i=1,18,"ClosePairs mNP1, t = 2",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=64 i=1,18,"ClosePairs mNP2, t = 2",eps,0.0,excluded (noncomputed),p→0
+new a=62089911 seed=123 P=64 i=1,18,"ClosePairs NJumps, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,19,"ClosePairs NP, t = 3",3.2e-157,3.2e-157,clear,p→0
+new a=62089911 seed=123 P=64 i=1,19,"ClosePairs mNP, t = 3",3.2e-157,3.2e-157,clear,p→0
+new a=62089911 seed=123 P=64 i=1,19,"ClosePairs mNP1, t = 3",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=64 i=1,19,"ClosePairs NJumps, t = 3",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,20,"ClosePairs NP, t = 7",1.8e-79,1.8e-79,clear,p→0
+new a=62089911 seed=123 P=64 i=1,20,"ClosePairs mNP, t = 7",1.8e-79,1.8e-79,clear,p→0
+new a=62089911 seed=123 P=64 i=1,20,"ClosePairs mNP1, t = 7",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=64 i=1,20,"ClosePairs NJumps, t = 7",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,21,"ClosePairsBitMatch, t = 2",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,22,"ClosePairsBitMatch, t = 4",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,33,"Gap, r = 0",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=64 i=1,34,"Gap, r = 22",eps,0.0,clear,p→0
+new a=62089911 seed=123 P=64 i=1,37,"Permutation, r = 0",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,38,"Permutation, r = 15",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,39,"CollisionPermut, r = 0",4.8e-11,4.8e-11,clear,p→0
+new a=62089911 seed=123 P=64 i=1,40,"CollisionPermut, r = 15",5.1e-6,5.1e-06,suspicious,p→0
+new a=62089911 seed=123 P=64 i=1,41,"MaxOft, t = 5",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,42,"MaxOft, t = 10",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,43,"MaxOft, t = 20",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,44,"MaxOft, t = 30",1 - eps1,1.0,clear,p→1
+new a=62089911 seed=123 P=64 i=1,64,"GCD, r = 10",9.1e-6,9.1e-06,suspicious,p→0
+new a=62089911 seed=123 P=64 i=1,74,"Fourier3, r = 0",2.3e-20,2.3e-20,clear,p→0
+new a=62089911 seed=123 P=64 i=1,75,"Fourier3, r = 20",4.4e-14,4.4e-14,clear,p→0
+new a=62089911 seed=123 P=64 i=1,78,"PeriodsInStrings, r = 0",1 -  4.3e-5,0.999957,suspicious,p→1
+new a=62089911 seed=123 P=64 i=1,85,"HammingIndep, L = 30",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,1,"SerialOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,2,"SerialOver, t = 4",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,3,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,4,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,5,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,6,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,7,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,8,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,9,"CollisionOver, t = 20",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,10,"CollisionOver, t = 20",1 - 1.8e-15,0.9999999999999982,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,11,"BirthdaySpacings, t = 2",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,12,"BirthdaySpacings, t = 3",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,13,"BirthdaySpacings, t = 4",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,14,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,15,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,16,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,17,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,18,"ClosePairs NP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,18,"ClosePairs mNP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,18,"ClosePairs mNP1, t = 2",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,18,"ClosePairs mNP2, t = 2",eps,0.0,excluded (noncomputed),p→0
+archived a=62089911 seed=123 P=16 i=16,18,"ClosePairs NJumps, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,19,"ClosePairs NP, t = 3",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,19,"ClosePairs mNP, t = 3",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,19,"ClosePairs mNP1, t = 3",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,19,"ClosePairs NJumps, t = 3",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,20,"ClosePairs NP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,20,"ClosePairs mNP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,20,"ClosePairs mNP1, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,20,"ClosePairs NJumps, t = 7",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,21,"ClosePairsBitMatch, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,22,"ClosePairsBitMatch, t = 4",1 -  4.8e-7,0.99999952,suspicious,p→1
+archived a=62089911 seed=123 P=16 i=16,33,"Gap, r = 0",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,34,"Gap, r = 22",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,37,"Permutation, r = 0",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,38,"Permutation, r = 15",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,39,"CollisionPermut, r = 0",1 -  5.1e-5,0.999949,suspicious,p→1
+archived a=62089911 seed=123 P=16 i=16,41,"MaxOft, t = 5",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,42,"MaxOft, t = 10",0.9998,0.9998,suspicious,p→1
+archived a=62089911 seed=123 P=16 i=16,43,"MaxOft, t = 20",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,44,"MaxOft, t = 30",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=16 i=16,65,RandomWalk1 H (L = 90),8.5e-7,8.5e-07,suspicious,p→0
+archived a=62089911 seed=123 P=16 i=16,74,"Fourier3, r = 0",5.7e-20,5.7e-20,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,75,"Fourier3, r = 20",1.7e-22,1.7e-22,clear,p→0
+archived a=62089911 seed=123 P=16 i=16,78,"PeriodsInStrings, r = 0",0.9992,0.9992,suspicious,p→1
+archived a=62089911 seed=123 P=16 i=16,85,"HammingIndep, L = 30",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,1,"SerialOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=16807 seed=123 P=1 i=1,2,"SerialOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=16807 seed=123 P=1 i=1,3,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=16807 seed=123 P=1 i=1,4,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=16807 seed=123 P=1 i=1,5,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=16807 seed=123 P=1 i=1,6,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=16807 seed=123 P=1 i=1,7,"CollisionOver, t = 8",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,8,"CollisionOver, t = 8",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,9,"CollisionOver, t = 20",1 -  7.9e-9,0.9999999921,suspicious,p→1
+archived a=16807 seed=123 P=1 i=1,10,"CollisionOver, t = 20",1 -  7.6e-6,0.9999924,suspicious,p→1
+archived a=16807 seed=123 P=1 i=1,11,"BirthdaySpacings, t = 2",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,12,"BirthdaySpacings, t = 3",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,13,"BirthdaySpacings, t = 4",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,14,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,15,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,16,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,17,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,18,"ClosePairs NP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=16807 seed=123 P=1 i=1,18,"ClosePairs mNP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=16807 seed=123 P=1 i=1,18,"ClosePairs mNP1, t = 2",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,18,"ClosePairs mNP2, t = 2",eps,0.0,excluded (noncomputed),p→0
+archived a=16807 seed=123 P=1 i=1,18,"ClosePairs NJumps, t = 2",1 - eps1,1.0,clear,p→1
+archived a=16807 seed=123 P=1 i=1,19,"ClosePairs NP, t = 3",3.2e-157,3.2e-157,clear,p→0
+archived a=16807 seed=123 P=1 i=1,19,"ClosePairs mNP, t = 3",3.2e-157,3.2e-157,clear,p→0
+archived a=16807 seed=123 P=1 i=1,19,"ClosePairs mNP1, t = 3",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,19,"ClosePairs NJumps, t = 3",1 - eps1,1.0,clear,p→1
+archived a=16807 seed=123 P=1 i=1,20,"ClosePairs NP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=16807 seed=123 P=1 i=1,20,"ClosePairs mNP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=16807 seed=123 P=1 i=1,20,"ClosePairs mNP1, t = 7",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,20,"ClosePairs NJumps, t = 7",1 - eps1,1.0,clear,p→1
+archived a=16807 seed=123 P=1 i=1,21,"ClosePairsBitMatch, t = 2",1 - eps1,1.0,clear,p→1
+archived a=16807 seed=123 P=1 i=1,22,"ClosePairsBitMatch, t = 4",1 - eps1,1.0,clear,p→1
+archived a=16807 seed=123 P=1 i=1,37,"Permutation, r = 0",1 - eps1,1.0,clear,p→1
+archived a=16807 seed=123 P=1 i=1,38,"Permutation, r = 15",1 - eps1,1.0,clear,p→1
+archived a=16807 seed=123 P=1 i=1,39,"CollisionPermut, r = 0",4.5e-15,4.5e-15,clear,p→0
+archived a=16807 seed=123 P=1 i=1,40,"CollisionPermut, r = 15",1.1e-9,1.1e-09,suspicious,p→0
+archived a=16807 seed=123 P=1 i=1,41,"MaxOft, t = 5",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,42,"MaxOft, t = 10",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,43,"MaxOft, t = 20",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,44,"MaxOft, t = 30",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,50,"AppearanceSpacings, r = 20",1 -  1.3e-7,0.99999987,suspicious,p→1
+archived a=16807 seed=123 P=1 i=1,63,"GCD, r = 0",2.3e-5,2.3e-05,suspicious,p→0
+archived a=16807 seed=123 P=1 i=1,65,RandomWalk1 H (L = 90),3.9e-6,3.9e-06,suspicious,p→0
+archived a=16807 seed=123 P=1 i=1,74,"Fourier3, r = 0",3.8e-26,3.8e-26,clear,p→0
+archived a=16807 seed=123 P=1 i=1,75,"Fourier3, r = 20",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,78,"PeriodsInStrings, r = 0",1 - 1.7e-10,0.99999999983,suspicious,p→1
+archived a=16807 seed=123 P=1 i=1,80,"HammingWeight2, r = 0",1 -  3.0e-8,0.99999997,suspicious,p→1
+archived a=16807 seed=123 P=1 i=1,85,"HammingIndep, L = 30",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,91,"Run of bits, r = 0",1 -  7.1e-6,0.9999929,suspicious,p→1
+archived a=16807 seed=123 P=1 i=1,92,"Run of bits, r = 20",eps,0.0,clear,p→0
+archived a=16807 seed=123 P=1 i=1,95,"AutoCor, d = 30",1 -  3.2e-9,0.9999999968,suspicious,p→1
+archived a=16807 seed=123 P=1 i=1,96,"AutoCor, d = 10",0.9999,0.9999,suspicious,p→1
+archived a=48271 seed=123 P=1 i=1,1,"SerialOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=48271 seed=123 P=1 i=1,2,"SerialOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=48271 seed=123 P=1 i=1,3,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=48271 seed=123 P=1 i=1,4,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=48271 seed=123 P=1 i=1,5,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=48271 seed=123 P=1 i=1,6,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=48271 seed=123 P=1 i=1,7,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+archived a=48271 seed=123 P=1 i=1,8,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+archived a=48271 seed=123 P=1 i=1,11,"BirthdaySpacings, t = 2",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,12,"BirthdaySpacings, t = 3",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,13,"BirthdaySpacings, t = 4",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,14,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,15,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,16,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,17,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,18,"ClosePairs NP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=48271 seed=123 P=1 i=1,18,"ClosePairs mNP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=48271 seed=123 P=1 i=1,18,"ClosePairs mNP1, t = 2",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,18,"ClosePairs mNP2, t = 2",eps,0.0,excluded (noncomputed),p→0
+archived a=48271 seed=123 P=1 i=1,18,"ClosePairs NJumps, t = 2",1 - eps1,1.0,clear,p→1
+archived a=48271 seed=123 P=1 i=1,19,"ClosePairs NP, t = 3",3.2e-157,3.2e-157,clear,p→0
+archived a=48271 seed=123 P=1 i=1,19,"ClosePairs mNP, t = 3",3.2e-157,3.2e-157,clear,p→0
+archived a=48271 seed=123 P=1 i=1,19,"ClosePairs mNP1, t = 3",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,19,"ClosePairs NJumps, t = 3",1 - eps1,1.0,clear,p→1
+archived a=48271 seed=123 P=1 i=1,20,"ClosePairs NP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=48271 seed=123 P=1 i=1,20,"ClosePairs mNP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=48271 seed=123 P=1 i=1,20,"ClosePairs mNP1, t = 7",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,20,"ClosePairs NJumps, t = 7",1 - eps1,1.0,clear,p→1
+archived a=48271 seed=123 P=1 i=1,21,"ClosePairsBitMatch, t = 2",1 - eps1,1.0,clear,p→1
+archived a=48271 seed=123 P=1 i=1,22,"ClosePairsBitMatch, t = 4",1 - eps1,1.0,clear,p→1
+archived a=48271 seed=123 P=1 i=1,37,"Permutation, r = 0",1 -  6.7e-6,0.9999933,suspicious,p→1
+archived a=48271 seed=123 P=1 i=1,38,"Permutation, r = 15",1 -  8.2e-6,0.9999918,suspicious,p→1
+archived a=48271 seed=123 P=1 i=1,40,"CollisionPermut, r = 15",0.9995,0.9995,suspicious,p→1
+archived a=48271 seed=123 P=1 i=1,41,"MaxOft, t = 5",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,42,"MaxOft, t = 10",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,43,"MaxOft, t = 20",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,44,"MaxOft, t = 30",eps,0.0,clear,p→0
+archived a=48271 seed=123 P=1 i=1,74,"Fourier3, r = 0",8.5e-24,8.5e-24,clear,p→0
+archived a=48271 seed=123 P=1 i=1,78,"PeriodsInStrings, r = 0",1 -  1.1e-9,0.9999999989,suspicious,p→1
+archived a=48271 seed=123 P=1 i=1,85,"HammingIndep, L = 30",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,1,"SerialOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,2,"SerialOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,3,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,4,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,5,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,6,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,7,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,8,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,11,"BirthdaySpacings, t = 2",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,12,"BirthdaySpacings, t = 3",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,13,"BirthdaySpacings, t = 4",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,14,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,15,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,16,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,17,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,18,"ClosePairs NP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,18,"ClosePairs mNP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,18,"ClosePairs mNP1, t = 2",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,18,"ClosePairs mNP2, t = 2",eps,0.0,excluded (noncomputed),p→0
+archived a=62089911 seed=123 P=1 i=1,18,"ClosePairs NJumps, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,19,"ClosePairs NP, t = 3",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,19,"ClosePairs mNP, t = 3",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,19,"ClosePairs mNP1, t = 3",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,19,"ClosePairs NJumps, t = 3",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,20,"ClosePairs NP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,20,"ClosePairs mNP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,20,"ClosePairs mNP1, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,20,"ClosePairs NJumps, t = 7",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,21,"ClosePairsBitMatch, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,22,"ClosePairsBitMatch, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,24,"SimpPoker, d = 16",0.9992,0.9992,suspicious,p→1
+archived a=62089911 seed=123 P=1 i=1,38,"Permutation, r = 15",1 -  2.9e-6,0.9999971,suspicious,p→1
+archived a=62089911 seed=123 P=1 i=1,39,"CollisionPermut, r = 0",1 - 1.4e-12,0.9999999999986,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,40,"CollisionPermut, r = 15",1 - 5.5e-10,0.99999999945,suspicious,p→1
+archived a=62089911 seed=123 P=1 i=1,41,"MaxOft, t = 5",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,42,"MaxOft, t = 10",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,43,"MaxOft, t = 20",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,44,"MaxOft, t = 30",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=1 i=1,74,"Fourier3, r = 0",9.0e-16,9e-16,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,78,"PeriodsInStrings, r = 0",1 -  7.7e-6,0.9999923,suspicious,p→1
+archived a=62089911 seed=123 P=1 i=1,85,"HammingIndep, L = 30",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=1 i=1,91,"Run of bits, r = 0",0.9998,0.9998,suspicious,p→1
+archived a=62089911 seed=123 P=256 i=256,1,"SerialOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,2,"SerialOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,3,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,4,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,5,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,6,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,7,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,8,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,11,"BirthdaySpacings, t = 2",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,12,"BirthdaySpacings, t = 3",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,13,"BirthdaySpacings, t = 4",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,14,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,15,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,16,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,17,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,18,"ClosePairs NP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,18,"ClosePairs mNP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,18,"ClosePairs mNP1, t = 2",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,18,"ClosePairs mNP2, t = 2",eps,0.0,excluded (noncomputed),p→0
+archived a=62089911 seed=123 P=256 i=256,18,"ClosePairs NJumps, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,19,"ClosePairs NP, t = 3",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,19,"ClosePairs mNP, t = 3",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,19,"ClosePairs mNP1, t = 3",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,19,"ClosePairs NJumps, t = 3",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,20,"ClosePairs NP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,20,"ClosePairs mNP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,20,"ClosePairs mNP1, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,20,"ClosePairs NJumps, t = 7",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,21,"ClosePairsBitMatch, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,22,"ClosePairsBitMatch, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,33,"Gap, r = 0",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,34,"Gap, r = 22",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,37,"Permutation, r = 0",1 -  1.2e-7,0.99999988,suspicious,p→1
+archived a=62089911 seed=123 P=256 i=256,38,"Permutation, r = 15",1 -  4.7e-7,0.99999953,suspicious,p→1
+archived a=62089911 seed=123 P=256 i=256,41,"MaxOft, t = 5",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,42,"MaxOft, t = 10",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,43,"MaxOft, t = 20",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,44,"MaxOft, t = 30",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=256 i=256,45,"SampleProd, t = 10",0.9997,0.9997,suspicious,p→1
+archived a=62089911 seed=123 P=256 i=256,74,"Fourier3, r = 0",9.1e-8,9.1e-08,suspicious,p→0
+archived a=62089911 seed=123 P=256 i=256,75,"Fourier3, r = 20",9.0e-51,9e-51,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,78,"PeriodsInStrings, r = 0",2.4e-4,0.00024,suspicious,p→0
+archived a=62089911 seed=123 P=256 i=256,79,"PeriodsInStrings, r = 15",1.3e-8,1.3e-08,suspicious,p→0
+archived a=62089911 seed=123 P=256 i=256,85,"HammingIndep, L = 30",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=256 i=256,91,"Run of bits, r = 0",1.2e-5,1.2e-05,suspicious,p→0
+archived a=62089911 seed=123 P=4 i=4,1,"SerialOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,2,"SerialOver, t = 4",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,3,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,4,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,5,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,6,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,7,"CollisionOver, t = 8",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,8,"CollisionOver, t = 8",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,9,"CollisionOver, t = 20",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,10,"CollisionOver, t = 20",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,11,"BirthdaySpacings, t = 2",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,12,"BirthdaySpacings, t = 3",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,13,"BirthdaySpacings, t = 4",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,14,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,15,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,16,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,17,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,18,"ClosePairs NP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,18,"ClosePairs mNP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,18,"ClosePairs mNP1, t = 2",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,18,"ClosePairs mNP2, t = 2",eps,0.0,excluded (noncomputed),p→0
+archived a=62089911 seed=123 P=4 i=4,18,"ClosePairs NJumps, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,19,"ClosePairs NP, t = 3",1.8e-103,1.8e-103,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,19,"ClosePairs mNP, t = 3",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,19,"ClosePairs mNP1, t = 3",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,19,"ClosePairs mNP2, t = 3",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,19,"ClosePairs NJumps, t = 3",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,19,"ClosePairs mNP2S, t = 3",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,20,"ClosePairs NP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,20,"ClosePairs mNP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,20,"ClosePairs mNP1, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,20,"ClosePairs NJumps, t = 7",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,21,"ClosePairsBitMatch, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,22,"ClosePairsBitMatch, t = 4",1 -  4.8e-7,0.99999952,suspicious,p→1
+archived a=62089911 seed=123 P=4 i=4,33,"Gap, r = 0",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,34,"Gap, r = 22",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,37,"Permutation, r = 0",1 - 2.3e-15,0.9999999999999977,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,38,"Permutation, r = 15",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,39,"CollisionPermut, r = 0",1 - 9.1e-12,0.9999999999909,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,40,"CollisionPermut, r = 15",1 -  1.1e-9,0.9999999989,suspicious,p→1
+archived a=62089911 seed=123 P=4 i=4,41,"MaxOft, t = 5",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,42,"MaxOft, t = 10",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,43,"MaxOft, t = 20",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,44,"MaxOft, t = 30",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=4 i=4,65,RandomWalk1 H (L = 90),2.8e-7,2.8e-07,suspicious,p→0
+archived a=62089911 seed=123 P=4 i=4,74,"Fourier3, r = 0",1.6e-17,1.6e-17,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,75,"Fourier3, r = 20",1.6e-5,1.6e-05,suspicious,p→0
+archived a=62089911 seed=123 P=4 i=4,78,"PeriodsInStrings, r = 0",1 -  9.6e-5,0.999904,suspicious,p→1
+archived a=62089911 seed=123 P=4 i=4,85,"HammingIndep, L = 30",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=4 i=4,86,"HammingIndep, L = 30",5.9e-7,5.9e-07,suspicious,p→0
+archived a=62089911 seed=123 P=64 i=64,1,"SerialOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,2,"SerialOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,3,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,4,"CollisionOver, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,5,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,6,"CollisionOver, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,7,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,8,"CollisionOver, t = 8",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,9,"CollisionOver, t = 20",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,10,"CollisionOver, t = 20",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,11,"BirthdaySpacings, t = 2",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,12,"BirthdaySpacings, t = 3",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,13,"BirthdaySpacings, t = 4",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,14,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,15,"BirthdaySpacings, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,16,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,17,"BirthdaySpacings, t = 8",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,18,"ClosePairs NP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,18,"ClosePairs mNP, t = 2",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,18,"ClosePairs mNP1, t = 2",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,18,"ClosePairs mNP2, t = 2",eps,0.0,excluded (noncomputed),p→0
+archived a=62089911 seed=123 P=64 i=64,18,"ClosePairs NJumps, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,19,"ClosePairs NP, t = 3",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,19,"ClosePairs mNP, t = 3",3.2e-157,3.2e-157,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,19,"ClosePairs mNP1, t = 3",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,19,"ClosePairs NJumps, t = 3",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,20,"ClosePairs NP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,20,"ClosePairs mNP, t = 7",1.8e-79,1.8e-79,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,20,"ClosePairs mNP1, t = 7",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,20,"ClosePairs NJumps, t = 7",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,21,"ClosePairsBitMatch, t = 2",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,22,"ClosePairsBitMatch, t = 4",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,33,"Gap, r = 0",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,34,"Gap, r = 22",eps,0.0,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,37,"Permutation, r = 0",1 - 4.4e-12,0.9999999999956,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,38,"Permutation, r = 15",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,39,"CollisionPermut, r = 0",1.5e-6,1.5e-06,suspicious,p→0
+archived a=62089911 seed=123 P=64 i=64,40,"CollisionPermut, r = 15",1.9e-7,1.9e-07,suspicious,p→0
+archived a=62089911 seed=123 P=64 i=64,41,"MaxOft, t = 5",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,42,"MaxOft, t = 10",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,43,"MaxOft, t = 20",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,44,"MaxOft, t = 30",1 - eps1,1.0,clear,p→1
+archived a=62089911 seed=123 P=64 i=64,64,"GCD, r = 10",3.6e-6,3.6e-06,suspicious,p→0
+archived a=62089911 seed=123 P=64 i=64,65,RandomWalk1 H (L = 90),8.3e-8,8.3e-08,suspicious,p→0
+archived a=62089911 seed=123 P=64 i=64,74,"Fourier3, r = 0",2.3e-17,2.3e-17,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,75,"Fourier3, r = 20",1.2e-13,1.2e-13,clear,p→0
+archived a=62089911 seed=123 P=64 i=64,78,"PeriodsInStrings, r = 0",0.9995,0.9995,suspicious,p→1
+archived a=62089911 seed=123 P=64 i=64,85,"HammingIndep, L = 30",eps,0.0,clear,p→0

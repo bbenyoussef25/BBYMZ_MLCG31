@@ -1,0 +1,40 @@
+Welch E2097 21 min lower -0.28663561171606655 max upper 0.16959009917545265 max p 4.188859858191164e-11 max adjusted 2.5133159149146985e-09 max abs effect 0.12430974848624395
+{'arm_a': 'leap', 'arm_b': 'mrg', 'metric': 'T_conf_days', 'ci90_low_pct': -0.28663561171606655, 'ci90_high_pct': 0.04764453233030309}
+{'arm_a': 'serial', 'arm_b': 'serialb', 'metric': 'T_conf_days', 'ci90_low_pct': -0.1314203008850489, 'ci90_high_pct': 0.16959009917545265}
+Welch E210 21 min lower -0.4834724956358661 max upper 0.3474399052794862 max p 3.036963225523507e-07 max adjusted 1.8221779353141044e-05 max abs effect 0.28110199536994535
+{'arm_a': 'leap', 'arm_b': 'block', 'metric': 'T_conf_days', 'ci90_low_pct': -0.4834724956358661, 'ci90_high_pct': -0.0787314951040246}
+{'arm_a': 'block', 'arm_b': 'serialb', 'metric': 'T_conf_days', 'ci90_low_pct': -0.002436784422291114, 'ci90_high_pct': 0.3474399052794862}
+Welch M210 18 min lower -0.3659762583207724 max upper 0.17941471673605722 max p 3.6583906150025443e-10 max adjusted 2.1950343690015265e-08 max abs effect 0.21344021966688143
+{'arm_a': 'block', 'arm_b': 'mrg', 'metric': 'T_conf_days', 'ci90_low_pct': -0.3659762583207724, 'ci90_high_pct': -0.038441518450658047}
+{'arm_a': 'mrg', 'arm_b': 'serial', 'metric': 'T_conf_days', 'ci90_low_pct': -0.11930463171938117, 'ci90_high_pct': 0.17941471673605722}
+paired E2097 18 min lower -0.2716364252778912 max upper 0.3200911143470943 max p 6.1394989557959e-08 max adjusted 2.762774530108155e-06 max abs effect 0.14339464763144583
+{'arm_a': 'leap', 'arm_b': 'serialb', 'metric': 'T_conf_days', 'ci90_low_pct': -0.2716364252778912, 'ci90_high_pct': 0.023016928305403302}
+{'arm_a': 'serial', 'arm_b': 'leap', 'metric': 'T_conf_days', 'ci90_low_pct': -0.03330181908420266, 'ci90_high_pct': 0.3200911143470943}
+paired E210 18 min lower -0.47143615615341417 max upper 0.4163823592153971 max p 1.480997750858898e-06 max adjusted 6.66448987886504e-05 max abs effect 0.28110199536994535
+{'arm_a': 'leap', 'arm_b': 'block', 'metric': 'T_conf_days', 'ci90_low_pct': -0.47143615615341417, 'ci90_high_pct': -0.09076783458647655}
+{'arm_a': 'serial', 'arm_b': 'leap', 'metric': 'T_conf_days', 'ci90_low_pct': 0.010824320678150888, 'ci90_high_pct': 0.4163823592153971}
+paired M210 9 min lower -0.3425496008619271 max upper 0.16106800096856688 max p 4.023951461182328e-08 max adjusted 1.8107781575320476e-06 max abs effect 0.1833851771585434
+{'arm_a': 'block', 'arm_b': 'serial', 'metric': 'T_conf_days', 'ci90_low_pct': -0.3425496008619271, 'ci90_high_pct': -0.0017580908928273604}
+{'arm_a': 'leap', 'arm_b': 'block', 'metric': 'T_conf_days', 'ci90_low_pct': -0.18353066353089928, 'ci90_high_pct': 0.16106800096856688}
+refs comparisons
+study  arm_a   arm_b      metric method  primary  reference_mean  margin_days  diff_days  diff_pct  se_days        df  ci90_low_pct  ci90_high_pct       tost_p  bonferroni_global_method
+ E210 serial serialb T_conf_days  Welch     True       11.118740     0.111187   0.011675  0.105003 0.011661 36.138562     -0.072035       0.282041 1.736444e-10              1.041867e-08
+ E210   leap serialb T_conf_days  Welch     True       11.118740     0.111187  -0.012075 -0.108600 0.012261 34.846878     -0.294936       0.077735 8.353074e-10              5.011845e-08
+ E210  block serialb T_conf_days  Welch     True       11.118740     0.111187   0.019180  0.172502 0.011525 36.415397     -0.002437       0.347440 8.110270e-10              4.866162e-08
+ E210    mrg serialb T_conf_days  Welch     True       11.118740     0.111187   0.012515  0.112558 0.010290 37.997956     -0.043473       0.268588 5.410496e-12              3.246297e-10
+ E210   leap   block T_conf_days  Welch     True       11.118740     0.111187  -0.031255 -0.281102 0.013343 37.635746     -0.483472      -0.078731 3.036963e-07              1.822178e-05
+ E210   leap     mrg T_conf_days  Welch     True       11.118740     0.111187  -0.024590 -0.221158 0.012293 34.974455     -0.407955      -0.034361 1.679359e-08              1.007616e-06
+ E210  block     mrg T_conf_days  Welch     True       11.118740     0.111187   0.006665  0.059944 0.011558 36.516255     -0.115493       0.235380 3.728421e-11              2.237053e-09
+E2097 serial serialb T_conf_days  Welch     True        8.724175     0.087242   0.001665  0.019085 0.007786 37.560700     -0.131420       0.169590 1.347217e-13              8.083303e-12
+E2097   leap serialb T_conf_days  Welch     True        8.724175     0.087242  -0.010845 -0.124310 0.007938 37.249402     -0.277784       0.029164 6.010701e-12              3.606421e-10
+E2097  block serialb T_conf_days  Welch     True        8.724175     0.087242  -0.004600 -0.052727 0.008427 35.952458     -0.215805       0.110351 5.286422e-12              3.171853e-10
+E2097    mrg serialb T_conf_days  Welch     True        8.724175     0.087242  -0.000420 -0.004814 0.008115 36.819711     -0.161763       0.152135 3.745162e-13              2.247097e-11
+E2097   leap   block T_conf_days  Welch     True        8.724175     0.087242  -0.006245 -0.071583 0.008942 37.623147     -0.244424       0.101258 2.713104e-11              1.627862e-09
+E2097   leap     mrg T_conf_days  Welch     True        8.724175     0.087242  -0.010425 -0.119496 0.008649 37.945046     -0.286636       0.047645 4.188860e-11              2.513316e-09
+E2097  block     mrg T_conf_days  Welch     True        8.724175     0.087242  -0.004180 -0.047913 0.009099 37.853252     -0.223777       0.127951 2.096335e-11              1.257801e-09
+ M210   leap  serial T_conf_days  Welch     True       11.129580     0.111296  -0.020410 -0.183385 0.008687 34.983963     -0.315260      -0.051510 1.288436e-12              7.730615e-11
+ M210  block  serial T_conf_days  Welch     True       11.129580     0.111296  -0.019160 -0.172154 0.010822 36.975783     -0.336197      -0.008110 1.526074e-10              9.156446e-09
+ M210    mrg  serial T_conf_days  Welch     True       11.129580     0.111296   0.003345  0.030055 0.009860 37.999351     -0.119305       0.179415 1.296395e-13              7.778373e-12
+ M210   leap   block T_conf_days  Welch     True       11.129580     0.111296  -0.001250 -0.011231 0.009744 31.868909     -0.159554       0.137091 5.630638e-13              3.378383e-11
+ M210   leap     mrg T_conf_days  Welch     True       11.129580     0.111296  -0.023755 -0.213440 0.008664 35.055170     -0.344956      -0.081924 3.171305e-12              1.902783e-10
+ M210  block     mrg T_conf_days  Welch     True       11.129580     0.111296  -0.022505 -0.202209 0.010803 36.927168     -0.365976      -0.038442 3.658391e-10              2.195034e-08

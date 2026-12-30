@@ -1,0 +1,46 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = 20d3304f5640, Linux
+
+P=16 round-robin scheme=1 replicate=0
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 20,   s = 10,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 2209
+Chi-square statistic                  : 2132.34
+p-value of test                       :    0.88
+
+-----------------------------------------------
+CPU time used                    :  00:00:02.23
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        P=16 round-robin scheme=1 replicate=0
+ Number of statistics:  1
+ Total CPU time:   00:00:02.23
+
+ All tests were passed
+
+
+
+RESULTS	HammingIndep=0.87635578267111558
+COUNTS 1875000 1875000 1875000 1875000 1875000 1875000 1875000 1875000 1875000 1875000 1875000 1875000 1875000 1875000 1875000 1875000

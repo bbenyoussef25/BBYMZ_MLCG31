@@ -1,0 +1,44 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = 20d3304f5640, Linux
+
+P=16 round-robin scheme=0 replicate=0
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 27,  k = 256,  Alpha =      0,  Beta =  0.125
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   41
+Chi-square statistic                  :   48.15
+p-value of test                       :    0.21
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.55
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        P=16 round-robin scheme=0 replicate=0
+ Number of statistics:  1
+ Total CPU time:   00:00:01.55
+
+ All tests were passed
+
+
+
+RESULTS	WeightDistrib=0.2058219545915122
+COUNTS 3200000 3200000 3200000 3200000 3200000 3200000 3200000 3200000 3200000 3200000 3200000 3200000 3200000 3200000 3200000 3200000

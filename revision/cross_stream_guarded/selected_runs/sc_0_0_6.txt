@@ -1,0 +1,53 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = 20d3304f5640, Linux
+
+P=16 round-robin scheme=0 replicate=0
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N =  1,  n = 2000000,  r =  0,   d = 100000,   t =  6
+
+      Number of categories = 100000
+      Expected number per category  = 20.00
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 99999
+Chi-square statistic                  :99696.00
+p-value of test                       :    0.75
+
+
+-----------------------------------------------
+Anderson-Darling statistic            :    0.59
+p-value of test                       :    0.41
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.87
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        P=16 round-robin scheme=0 replicate=0
+ Number of statistics:  2
+ Total CPU time:   00:00:01.87
+
+ All tests were passed
+
+
+
+RESULTS	MaxOft=0.75071022298327661	MaxOft AD=0.41380222200527839
+COUNTS 750000 750000 750000 750000 750000 750000 750000 750000 750000 750000 750000 750000 750000 750000 750000 750000

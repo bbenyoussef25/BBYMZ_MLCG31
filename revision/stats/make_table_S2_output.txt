@@ -1,0 +1,7 @@
+Welch principal 78, exploratory 12, total 90, paired 54
+principal Welch CI -0.483 to 0.347, all Welch -0.483 to 0.418, max Welch TOST p 3.04e-07
+paired CI -0.471 to 0.416, max paired TOST p 7.12e-06
+  Emulated P16 210 cells: reference-only -0.295 to 0.347 | principal -0.483 to 0.347 | paired -0.471 to 0.416 | max TOST p 3.04e-07
+  Emulated P16 2097 cells: reference-only -0.278 to 0.152 | principal -0.287 to 0.170 | paired -0.272 to 0.320 | max TOST p 4.19e-11
+  MPI P16 210 cells: reference-only -0.336 to 0.179 | principal -0.366 to 0.179 | paired -0.343 to 0.161 | max TOST p 3.66e-10
+  Emulated P54 177 cells: reference-only -0.139 to 0.326 | principal -0.195 to 0.326 | paired -0.231 to 0.361 | max TOST p 2.04e-07

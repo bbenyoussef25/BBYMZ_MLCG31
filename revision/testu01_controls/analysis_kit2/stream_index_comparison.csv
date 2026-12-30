@@ -1,0 +1,9 @@
+battery,P,clear_iP,clear_i1,common,differences
+Crush,4,43,42,42,"i = P only: #39 CollisionPermut, r = 0 p→1, other stream 1 -  1.0e-5 (suspicious)"
+Crush,16,40,40,40,none
+Crush,64,42,43,42,"i = 1 only: #39 CollisionPermut, r = 0 p→0, other stream 1.5e-6 (suspicious)"
+Crush,256,37,38,37,"i = 1 only: #38 Permutation, r = 15 p→1, other stream 1 -  4.7e-7 (suspicious)"
+BigCrush,4,59,60,59,"i = 1 only: #61 WeightDistrib, r = 28 p→0, other stream 4.2e-9 (suspicious)"
+BigCrush,16,56,58,56,"i = 1 only: #62 WeightDistrib, r = 0 p→0, other stream 1.5e-8 (suspicious); i = 1 only: #64 WeightDistrib, r = 26 p→0, other stream 3.7e-4 (suspicious)"
+BigCrush,64,60,61,59,"i = P only: #62 WeightDistrib, r = 0 p→0, other stream 1.6e-6 (suspicious); i = 1 only: #40 Permutation, t = 3 p→0, other stream 6.9e-5 (suspicious); i = 1 only: #63 WeightDistrib, r = 10 p→0, other stream 1.3e-8 (suspicious)"
+BigCrush,256,59,59,57,"i = P only: #60 WeightDistrib, r = 20 p→0, other stream 1.4e-8 (suspicious); i = P only: #61 WeightDistrib, r = 28 p→0, other stream 3.1e-6 (suspicious); i = 1 only: #49 MaxOft AD, t = 32 p→0, other stream 2.7e-5 (suspicious); i = 1 only: #64 WeightDistrib, r = 26 p→0, other stream 4.2e-10 (suspicious)"

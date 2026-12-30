@@ -1,0 +1,11 @@
+run,header_match,test_executions,summary_with_cpu,reported_statistics,pvals_reported,mnp2_t2_summary_rows,mnp2_t2_detail_noncomputed,mnp2_t2_excluded,computed_statistics,clear,suspicious,cpu
+new a=62089911 seed=123 P=256 i=1,True,96,True,140,140,1,True,True,139,38,7,00:27:12.93
+new a=62089911 seed=123 P=4 i=1,True,96,True,142,142,1,True,True,141,42,7,00:27:30.72
+new a=62089911 seed=123 P=64 i=1,True,96,True,140,140,1,True,True,139,43,3,00:27:18.28
+archived a=62089911 seed=123 P=16 i=16,True,96,True,140,140,1,True,True,139,40,5,00:27:30.65
+archived a=16807 seed=123 P=1 i=1,True,96,True,140,140,1,True,True,139,40,11,00:27:45.77
+archived a=48271 seed=123 P=1 i=1,True,96,True,140,140,1,True,True,139,35,4,00:27:51.82
+archived a=62089911 seed=123 P=1 i=1,True,96,True,140,140,1,True,True,139,36,5,00:27:39.21
+archived a=62089911 seed=123 P=256 i=256,True,96,True,140,140,1,True,True,139,37,7,00:27:05.82
+archived a=62089911 seed=123 P=4 i=4,True,96,True,142,142,1,True,True,141,43,6,00:28:14.14
+archived a=62089911 seed=123 P=64 i=64,True,96,True,140,140,1,True,True,139,42,5,00:27:56.94

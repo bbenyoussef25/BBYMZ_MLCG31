@@ -1,0 +1,11 @@
+--- ca/serial/Makefile
++++ ca_hook/Makefile
+@@ -15,7 +15,7 @@
+ OBJS = prng_streams.o rng_emul.o main3d.o data3d.o crl3d.o scramble3d.o \
+        stay3d.o moveft3d.o movdir3d.o growft3d.o movetr3d.o movetd3d.o \
+        growtr3d.o growtd3d.o sgl3d.o spr3d.o stp3d.o growtu3d.o \
+-       movetu3d.o ecl3d.o
++       movetu3d.o ecl3d.o snapocc.o
+ 
+ product: $(OBJS)
+ 	$(FC) -o $@ $(OBJS)

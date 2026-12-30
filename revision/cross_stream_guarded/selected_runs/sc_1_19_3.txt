@@ -1,0 +1,44 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = 20d3304f5640, Linux
+
+P=16 round-robin scheme=1 replicate=19
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 22,   Alpha =        0,   Beta  = 0.00390625
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 1114
+Chi-square statistic                  : 1120.81
+p-value of test                       :    0.44
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.41
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        P=16 round-robin scheme=1 replicate=19
+ Number of statistics:  1
+ Total CPU time:   00:00:01.41
+
+ All tests were passed
+
+
+
+RESULTS	Gap=0.43718850767809991
+COUNTS 3206580 3206580 3206580 3206580 3206580 3206580 3206580 3206580 3206580 3206580 3206580 3206580 3206580 3206579 3206579 3206579
